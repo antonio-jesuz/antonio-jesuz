@@ -1,9 +1,3 @@
-Hello there 👋
+# Antonio Jesuz
 
-A Backend Engineer focused on Go, Software Architecture and High-Performance Systems.
-
-- ⚙️ I work primarily with `.go`, `.sql` and `.py`
-- 🏗️ I'm interested in Backend Engineering, Distributed Systems and Software Architecture
-- 🚀 Building: SecScanGo, GoMonitora and other Go projects
-- 🔍 Exploring: concurrency, observability, system design and performance optimization
-- 💬 Feel free to talk to me about Go, Backend Development, Software Architecture and Engineering
+DevOps & SRE professional in transition with 4+ years of experience in IT operations, infrastructure support and systems administration. I work with Linux, Go, Python, Shell Script, SQL, Git and GitHub Actions, and explore Docker, Docker Compose, Prometheus and Grafana through personal projects and labs. My projects include GoFlow, GoMonitora and SecScanGo, focused on backend services, monitoring and security automation. In my current role, I contribute to infrastructure operations, incident management and process automation, with results including a 30% reduction in MTTR and 15% lower operating costs. I’m interested in DevOps, SRE, observability and infrastructure automation.
